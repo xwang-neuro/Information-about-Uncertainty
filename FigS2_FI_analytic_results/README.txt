@@ -1,0 +1,1 @@
+Run run_plot_figures.m to reproduce the analytical Fisher-information figure. No precomputed simulation data are required.
